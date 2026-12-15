@@ -1,0 +1,32 @@
+{
+ "id": "./",
+ "name": "Gestion CCLAM Sud-Kivu",
+ "short_name": "CCLAM SK",
+ "description": "Gestion de l'organigramme, des postes et du personnel",
+ "lang": "fr",
+ "start_url": "./",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#eef2f9",
+ "theme_color": "#0b1f4d",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  },
+  {
+   "src": "icon-maskable.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
